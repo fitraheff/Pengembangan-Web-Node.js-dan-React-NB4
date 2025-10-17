@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+header {
+    background-color: #f8f1e9;
+    padding: 10px 30px 0;
+}
+
+.header-content {
+    margin: 0 0 15px 0;
+    display: flex;
+}
+
+.header-text {
+    flex-grow: 1;
+    text-align: center;
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #4a2c2a;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #6b4e31;
+    font-style: italic;
+    align-content: center;
+}
+
+/* Navigation */
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: #4a2c2a;
+    text-decoration: none;
+    font-size: 1.1em;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8b4513;
+    text-decoration: underline;
+}
+
+/* General Styles */
+section {
+    max-width: 800px;
+    margin: 0px auto;
+    padding: 20px 20px 0 20px;
+}
+
+/* Heading */
+article h2 {
+    font-size: 1.8em;
+    color: #4a2c2a;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+article h3 {
+    font-size: 1.4em;
+    color: #4a2c2a;
+    margin-bottom: 10px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+article p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+figure {
+    margin: 15px 0;
+}
+
+figure img {
+    display: block;
+    margin: 0 auto;
+}
+
+figcaption {
+    font-size: 1em;
+    color: green;
+    margin-top: 5px;
+    text-align: center;
+}
+
+ul {
+    list-style-position: inside;
+    margin-bottom: 15px;
+}
+
+ul li {
+    font-size: 1.1em;
+    margin: 5px 0;
+}
+
+/* Form */
+form {
+    justify-content: center;
+}
+
+form label {
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 5px;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input[type="submit"] {
+    background-color: #e0c4a4;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #d3a67a;
+}
+
+/* Table */
+.menu-table {
+    width: 70%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.menu-table th,
+.menu-table td {
+    border: 1px solid #d3a67a;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.makanan thead tr {
+    background-color: lightgreen;
+}
+
+.minuman thead tr {
+    background-color: rgb(21, 185, 240);
+}
+
+.info {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #e0c4a4;
+    padding: 10px 0;
+    color: #4a2c2a;
+    font-size: 1em;
+    text-align: center;
+}
